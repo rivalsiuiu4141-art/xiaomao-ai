@@ -1,0 +1,18 @@
+{
+  "name": "小貓 AI",
+  "short_name": "小貓 AI",
+  "description": "可加入主畫面的小貓 AI 網站",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff8ef",
+  "theme_color": "#fff8ef",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
